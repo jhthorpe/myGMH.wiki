@@ -22,4 +22,22 @@ Where it is clear that the off-diagonal elements between diabats (u_ab) are zero
 
 And the M matrix (the eigenvectors) defines our transformation from the adiabatic to the GMH diabatic representations:
 
-![](http://latex2png.com/output//latex_53747e88baf1b22424d6627e8fb54379.png)
+![](http://latex2png.com/output//latex_53747e88baf1b22424d6627e8fb54379.png)  
+
+The power of the GMH approach is that we are not limited to only two-level systems. Take, for instance, the following situation. We have a molecular system with two sites (somewhat separated molecules): X,Y. In the diabatic picture, the charge is on "molecule" (diabat) X. It then undergoes electron transfers of the following varieties:
+      
+      X(2s) + Y -> X + Y(2s)  
+      X(2s) + Y -> X + Y(2Px)  
+
+Where the end products Y(2s) and Y(2Px) are localized on the same "site". The diabatic Hamiltonian we are seeking is then...
+
+![](http://latex2png.com/output//latex_0068216218932b08dea19aa11bf0a066.png)
+
+Where the the X -> Y transfers are diabatic, but the charges localized on Y (2S and 2Px) are locally-adiabatic. The procedure is then as follows:
+
+1. Fully diagonalize adiabatic dipole matrix. 
+2. Use this transformation matrix to obtain the fully-diabatic Hamiltonian. 
+3. Transform the fully-diabatic Hamiltonian into the desired GMH Hamiltonian. 
+4. Use this transformation matrix to transform the (currently diagonal) dipole matrix into the GMH dipole matrix.
+
+This, obviously, requires a specialized routine for step 3, which is located in the hcbd.f90 module here. It should be noted that the dipole matrix is a 2-dimensional matrix, where each element is the scalar-projection of that cartesian dipole vector onto the average dipole differences vector (between diagonal elements). 
