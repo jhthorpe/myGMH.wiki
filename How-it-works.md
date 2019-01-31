@@ -18,7 +18,7 @@ to the diabatic form:
 
 Where it is clear that the off-diagonal elements between diabats (u_ab) are zero. Clearly this is just the eigenvalue problem:
 
-![](http://latex2png.com/output//latex_475a99a48241fa1f703cb479ee4d9d9c.png)  
+![](http://latex2png.com/output//latex_3f15affcfa3e8aeb9729050759b8a107.png)  
 
 And the M matrix (the eigenvectors) defines our transformation from the adiabatic to the GMH diabatic representations:
 
