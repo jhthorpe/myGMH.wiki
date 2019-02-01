@@ -33,7 +33,7 @@ Where the end products Y(2s) and Y(2Px) are localized on the same "site". The di
 
 ![](http://latex2png.com/output//latex_0068216218932b08dea19aa11bf0a066.png)
 
-Where the the X -> Y transfers are diabatic, but the charges localized on Y (2S and 2Px) are locally-adiabatic. The procedure is then as follows:
+Where the the X -> Y transfers are diabatic, but the states with charges localized on Y (2S and 2Px) are locally-adiabatic. The procedure is then as follows:
 
 1. Fully diagonalize adiabatic dipole matrix. 
 2. Use this transformation matrix to obtain the fully-diabatic Hamiltonian. 
