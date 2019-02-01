@@ -18,11 +18,11 @@ to the diabatic form:
 
 Where it is clear that the off-diagonal elements between diabats (u_ab) are zero. Clearly this is just the eigenvalue problem:
 
-![](http://latex2png.com/output//latex_3f15affcfa3e8aeb9729050759b8a107.png)  
+![](http://latex2png.com/output//latex_3e4d0f2e208e18749a26df5b1005ee6d.png)  
 
 And the M matrix (the eigenvectors) defines our transformation from the adiabatic to the GMH diabatic representations:
 
-![](http://latex2png.com/output//latex_53747e88baf1b22424d6627e8fb54379.png)  
+![](http://latex2png.com/output//latex_76e5956819f05ba0b89ede434ce889ff.png)  
 
 The power of the GMH approach is that we are not limited to only two-level systems. Take, for instance, the following situation. We have a molecular system with two sites (somewhat separated molecules): X,Y. In the diabatic picture, the charge is on "molecule" (diabat) X. It then undergoes electron transfers of the following varieties:
       
