@@ -6,12 +6,31 @@ To use this program, you need three files:
 
 The structure is as follows:
 
-**gmh.data**
-      3        #number of states
+**gmh.data**  
+      3        #number of adiabatic states
              
       1         
       1  1   
-      1  0  1    #lower diagonal coupling matrix. 1 means they are diabolically coupled, 0 means not.
+      1  0  1    #lower diagonal coupling matrix. 1 : diabatically coupled, 0 : not.  
+
+**dipole.data**  
+      10         #x component dipole data
+      2 1        #element (2,2) is the x component of the 2nd adiabatic dipole moment
+      1 5 10     #element (2,1) is the x component of the 1 -> 2 transition dipole moment
+
+      10         #y component dipole data
+      2 1
+      1 5 6
+
+      10         #z component dipole data
+      2 1
+      1 25 -5  
+
+**adiabat.data**  
+      -10        #energies (relative or otherwise) of adiabatic states
+      -20
+      -15 
+
 
     
       
