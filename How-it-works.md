@@ -40,4 +40,6 @@ Where the the X -> Y transfers are diabatic, but the charges localized on Y (2S 
 3. Transform the fully-diabatic Hamiltonian into the desired GMH Hamiltonian. 
 4. Use this transformation matrix to transform the (currently diagonal) dipole matrix into the GMH dipole matrix.
 
-This, obviously, requires a specialized routine for step 3, which is located in the hcbd.f90 module here. It should be noted that the dipole matrix is a 2-dimensional matrix, where each element is the scalar-projection of that cartesian dipole vector onto the average dipole differences vector (between diagonal elements). 
+This, obviously, requires a specialized routine for step 3, which is located in the hcbd.f90 module here. Additionally, one should be very careful that your diagonalizer does NOT change the positions of the eigenvalues/eigenvectors.
+
+ It should be noted that the dipole matrix is a 2-dimensional matrix, where each element is the scalar-projection of that cartesian dipole vector onto the average dipole differences vector (between diagonal elements). 
