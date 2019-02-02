@@ -33,7 +33,10 @@ The structure is as follows:
       -10        #energies (relative or otherwise) of adiabatic states
       -20
       -15 
+  
 
+**Running a calculation**  
+Just call the 'gmh' program that was compiled in 'bindir' (in the Makefile). 
 
     
       
