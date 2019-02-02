@@ -6,7 +6,7 @@ To use this program, you need three files:
 
 The structure is as follows:
 
-**gmh.data**  
+## gmh.data  
   
       3        #number of adiabatic states
              
@@ -14,7 +14,7 @@ The structure is as follows:
       1  1   
       1  0  1    #lower diagonal coupling matrix. 1 : diabatically coupled, 0 : not.  
 
-**dipole.data**  
+## dipole.data  
      
       10         #x component dipole data
       2 1        #element (2,2) is the x component of the 2nd adiabatic dipole moment
@@ -28,14 +28,14 @@ The structure is as follows:
       2 1
       1 25 -5  
 
-**adiabat.data** 
+## adiabat.data 
     
       -10        #energies (relative or otherwise) of adiabatic states
       -20
       -15 
   
 
-**Running a calculation**  
+## Running a calculation 
 Just call the 'gmh' program that was compiled in 'bindir' (in the Makefile). 
 
     
