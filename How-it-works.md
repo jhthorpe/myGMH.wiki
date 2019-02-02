@@ -42,6 +42,6 @@ Where the the X -> Y transfers are diabatic, but the states with charges localiz
 
 This, obviously, requires a specialized routine for step 3, which is located in the hcbd.f90 module here. This module uses a hand-coded Jacobi-Rotation scheme to eliminate the required elements to within numerical precision. 
 
-Additionally, one should be very careful that your diagonalizer does NOT change the positions of the eigenvalues/eigenvectors.
+Additionally, one should be very careful that your diagonalizer does NOT change the positions of the eigenvalues/eigenvectors (my hand-coded one does not).
 
  It should be noted that the dipole matrix is a 2-dimensional matrix, where each element is the scalar-projection of that cartesian dipole vector onto the average dipole differences vector (between diagonal elements). 
